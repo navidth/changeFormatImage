@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>تبدیل تصاویر</title>
+      <!-- Bootstrap CSS -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+      <style>
+            body {
+                  background: #0b1425;
+                  color: #ffffff;
+                  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                  min-height: 100vh;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  padding: 20px;
+            }
+
+            .card {
+                  background: #101d3a;
+                  border-radius: 20px;
+                  padding: 30px;
+                  width: 100%;
+                  max-width: 500px;
+                  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+                  color: #ffffff;
+
+            }
+
+            .btn-primary {
+                  background: #4f7ef2;
+                  border: none;
+            }
+
+            .btn-primary:hover {
+                  background: #3a61c9;
+            }
+
+            .form-label {
+                  font-weight: 600;
+            }
+
+            .form-select,
+            .form-control {
+                  background: #0b1425;
+                  border: 1px solid #7474743b;
+                  color: #ededed;
+            }
+
+            .form-control:focus,
+            .form-select:focus {
+                  box-shadow: 0 0 0 0.25rem rgba(79, 126, 242, 0.25);
+                  border-color: #4f7ef2;
+                  outline: none;
+            }
+
+            h2,
+            pre {
+                  margin-bottom: 20px;
+                  text-align: center;
+                  color: #ffffff;
+            }
+      </style>
+</head>
+
+<body>
+
+      <div class="card">
+            <h2>تبدیل تصویر</h2>
+            <pre>PNG/JPG To WebP/SVG</pre>
+            <form>
+                  <div class="mb-3">
+                        <label for="fileInput" class="form-label">انتخاب فایل تصویر</label>
+                        <input class="form-control" type="file" id="fileInput" accept="image/png, image/jpeg">
+                  </div>
+
+                  <div class="mb-3">
+                        <label for="formatSelect" class="form-label">فرمت خروجی</label>
+                        <select class="form-select" id="formatSelect">
+                              <option value="webp">WebP</option>
+                              <option value="svg">SVG</option>
+                        </select>
+                  </div>
+
+                  <button type="button" id="submit" class="btn btn-primary w-100">تبدیل و دانلود</button>
+            </form>
+      </div>
+
+      <!-- Bootstrap JS (اختیاری، برای اجزای تعاملی) -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/imagetracerjs@1.2.0/imagetracer.min.js"></script>
+      <script src="
+https://cdn.jsdelivr.net/npm/imagetracerjs@1.2.6/imagetracer_v1.2.6.min.js
+"></script>
+      <script src="index.js"></script>
+</body>
+
+</html>
